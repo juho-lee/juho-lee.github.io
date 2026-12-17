@@ -11,18 +11,31 @@ Scholar](https://scholar.google.co.kr/citations?user=Py4URJUAAAAJ&hl=en).
 †: co-corresponding 
 
 ## Preprints
-- [Hybrid generative-contrastive representation learning](https://arxiv.org/abs/2106.06162)\\
-Saehoon Kim, Sungwoong Kim, **Juho Lee**
 
-- [Learning to pool in graph neural networks for extrapolation](https://arxiv.org/abs/2106.06210)\\
-Jihoon Ko, Taehyung Kwon, Kijung Shin, **Juho Lee**
+- [Variational Wrapper for Predictive Resampling](https://arxiv.org/abs/2612.26240)\\
+Deukhwan Cho, Yejoon Yoon, Mohammad Emtiyaz Khan, **Juho Lee**
 
-- [Deep amortized clustering](https://arxiv.org/abs/1909.13433)\\
-**Juho Lee**, Yoonho Lee, Yee Whye Teh\\
-A preliminary version of this work has been accepted to [NeurIPS 2019 Sets & Partitions workshop](https://www.sets.parts) as an oral presentation.
+- [Functional Martingale Coherence and Amortized Uncertainty for Frozen Forecasters](https://arxiv.org/abs/2612.26212)\\
+Deukhwan Cho, **Juho Lee**
 
-- [Adaptive network sparsification with dependent variational beta-Bernoulli dropout](https://arxiv.org/abs/1805.10896v3)\\
-**Juho Lee**, Saehoon Kim, Jaehong Yoon, Hae Beom Lee, Eunho Yang, Sung Ju Hwang
+- [{AlphaCast}: A Diffusion-Based Probabilistic Weather Forecasting System](https://arxiv.org/abs/2612.23267v1)\\
+Gyeonghoon Ko, Yegon Kim, Jeongjun Lee, Giung Nam, Sunyoung Kim, Jeong Hoon Cho, Hyesook Lee, **Juho Lee**
+
+- [Proper Scoring Rule-based Diffusion for Probabilistic Weather Forecasting](https://arxiv.org/abs/2609.38632)\\
+Joonhyeong Park, Giung Nam, Hyungi Lee, Kyunghyun Cho, Byoungwoo Park, **Juho Lee**
+
+- [{LongTake}: Learning to Sustain Dynamics in Long-Horizon Video Generation](https://arxiv.org/abs/2609.38562)\\
+Byoungwoo Park, Jaemoo Choi, **Juho Lee**, Yongxin Chen\\
+[Page](https://bw-park.github.io/LongTake/)
+
+- [Diffusion Policy Improvement with Proposal-Conditioned Refinement Flows](https://arxiv.org/abs/2609.36812)\\
+Junhyun Ha, **Juho Lee**, Byoungwoo Park\\
+[Blog](https://hajunhyun.github.io/blog/preflow/)
+
+- [No Pain, More Gain: Iterative Merging for Effective Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2609.34745)\\
+Seonghyeon Kim, Chaeyun Jang, Noah Lee, Boseop Kim, **Juho Lee**\\
+[Page](https://chaeyoon-jang.github.io/im-mopd/)
+[Code](https://github.com/shkim0824/immopd)
 
 ## Journals
 - [Over-parameterised shallow neural networks with asymmetrical node scaling: global convergence guarantees and feature learning](https://arxiv.org/abs/2302.01002)\\
@@ -48,6 +61,40 @@ Journal of Advances in Modeling Earth Systems, October 2022
 
 
 ## Conferences
+
+- [Competing Event Models: Next Event Prediction Under Interventions](https://openreview.net/forum?id=ekD79mlpR7)\\
+Yoav Wald, Xiang Gao, Sumit Chopra, **Juho Lee**, Rajesh Ranganath\\
+NeurIPS 2026
+
+- [Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios](https://openreview.net/forum?id=bk4w1XMdSu)\\
+Jungwon Choi, **Juho Lee**\\
+NeurIPS 2026
+
+- [Coarse-to-Fine Compositional Diffusion for Long-Horizon Planning](https://openreview.net/forum?id=xTMCXC32qJ)\\
+Byoungwoo Park, Utkarsh Aashu Mishra, Jaemoo Choi, **Juho Lee**, Yongxin Chen\\
+NeurIPS 2026
+[Page](https://cofi-diffusion.github.io/)
+[Code](https://github.com/bw-park/CoFi)
+
+- [Generative Active Learning via {Bayesian} Acquisition for Improving the Efficiency of Synthetic Data](https://openreview.net/forum?id=n94j33Dy4F)\\
+Jeongjun Lee, Gyeonghoon Ko, **Juho Lee**\\
+NeurIPS 2026
+
+- [Mixture-Trained Merging for Unified Multi-Objective Models](https://openreview.net/forum?id=8Ljh5OkXTi)\\
+SeongHyeon Kim\*, Chaeyun Jang\*, Seungyoo Lee, Jiyeon Ham, Yunju Bak, Boseop Kim, **Juho Lee**\\
+NeurIPS 2026
+
+- [{SAVE}: Sparsity-Aware Influence Estimation for Vocabulary-Expanded {LLMs}](https://openreview.net/forum?id=TKPDoEpPd9)\\
+Seungyoo Lee, Giung Nam, Seanie Lee, Hyungi Lee†, **Juho Lee**†\\
+NeurIPS 2026
+
+- [{SKIM}: Pruning Large Language Model Agents via Selective Knowledge Informed Masking](https://openreview.net/forum?id=QLGlAPvyfZ)\\
+Moonseok Choi, Jongwon Jeong, Minki Kang, Giung Nam†, **Juho Lee**†\\
+NeurIPS 2026
+
+- [Example-Based Spatial Guidance for Training-Free Concept Erasure in Diffusion Models](https://openreview.net/forum?id=kCWbL63oQy)\\
+Younghwan Kil, Giung Nam, Joonhyeong Park, Jinwoo Shin, **Juho Lee**\\
+NeurIPS 2026
 
 - Stochastic optimal control for continuous-time fMRI representation learning \\
 Joonhyeong Park\*, Byoungwoo Park\*, Chang-Bae Bang, Jungwon Choi, Hyungjin Chung, Byung-Hoon Kim, **Juho Lee**\\
@@ -387,3 +434,18 @@ NeurIPS 2019 Sets & Partitions workshop (**contributed talk**), 2019
 - [Graph embedding VAE: a permutation invariant model of graph structure](https://grlearning.github.io/papers/19.pdf)\\
 Tony Duan, **Juho Lee**\\
 NeurIPS 2019 Graph Representation Learning workshop, 2019
+
+## Old Preprints
+
+- [Hybrid generative-contrastive representation learning](https://arxiv.org/abs/2106.06162)\\
+Saehoon Kim, Sungwoong Kim, **Juho Lee**
+
+- [Learning to pool in graph neural networks for extrapolation](https://arxiv.org/abs/2106.06210)\\
+Jihoon Ko, Taehyung Kwon, Kijung Shin, **Juho Lee**
+
+- [Deep amortized clustering](https://arxiv.org/abs/1909.13433)\\
+**Juho Lee**, Yoonho Lee, Yee Whye Teh\\
+A preliminary version of this work has been accepted to [NeurIPS 2019 Sets & Partitions workshop](https://www.sets.parts) as an oral presentation.
+
+- [Adaptive network sparsification with dependent variational beta-Bernoulli dropout](https://arxiv.org/abs/1805.10896v3)\\
+**Juho Lee**, Saehoon Kim, Jaehong Yoon, Hae Beom Lee, Eunho Yang, Sung Ju Hwang

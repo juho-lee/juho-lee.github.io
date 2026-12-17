@@ -102,6 +102,12 @@ body {
 
 h1,
 h2,
+h3 {
+  font-weight: 400;
+}
+
+h1,
+h2,
 h3,
 p {
   margin: 0;
@@ -109,7 +115,6 @@ p {
 
 h1 {
   font-size: 2rem;
-  font-weight: 600;
 }
 
 .subtitle {
@@ -189,6 +194,10 @@ h2 {
   margin-top: 4px;
 }
 
+#activities-content strong {
+  font-weight: 400;
+}
+
 .section-head {
   display: flex;
   flex-wrap: wrap;
@@ -212,6 +221,26 @@ h2 {
   margin-top: 8px;
 }
 
+.publication-nav {
+  gap: 8px;
+}
+
+.publication-nav a {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-size: 0.9rem;
+}
+
+.publication-nav a:hover,
+.publication-nav a:focus-visible {
+  border-color: currentColor;
+}
+
+.publication-group {
+  scroll-margin-top: 16px;
+}
+
 .publication-sections {
   margin-top: 24px;
   display: grid;
@@ -223,7 +252,6 @@ h2 {
   padding-bottom: 8px;
   border-bottom: 1px solid var(--line);
   font-size: 1.04rem;
-  font-weight: 600;
 }
 
 .publication-year-groups {
@@ -261,7 +289,7 @@ h2 {
 }
 
 .pub-title {
-  font-weight: 600;
+  font-weight: 400;
   line-height: 1.4;
 }
 
@@ -316,7 +344,7 @@ h2 {
 }
 
 .author-self {
-  font-weight: 650;
+  font-weight: 400;
   color: var(--fg);
 }
 

@@ -1,5 +1,29 @@
 export const TALKS = [
   {
+    title: "Predictive Bayes with large language models",
+    event: "LeT Workshop (Learning Theory Workshop), POSTECH",
+    location: "Pohang, South Korea",
+    year: 2026,
+    month: "October",
+    day: 7,
+  },
+  {
+    title: "From Drift to Coherence: Stabilizing Beliefs in LLMs",
+    event: "ProbML 2026 (Symposium on Probabilistic Machine Learning)",
+    location: "Seoul, South Korea",
+    year: 2026,
+    month: "July",
+    day: 5,
+  },
+  {
+    title: "Panel Discussion (Panelist)",
+    event: "ProbML 2026 (Symposium on Probabilistic Machine Learning)",
+    location: "Seoul, South Korea",
+    year: 2026,
+    month: "July",
+    day: 5,
+  },
+  {
     title: "Martingale posterior neural processes",
     event: "BIRS Workshop Chennai",
     location: "India",
@@ -96,19 +120,19 @@ export const TEACHING = [
 
 export const SERVICE = [
   {
-    role: "Area Chair",
-    details: "NeurIPS (2023-2025), ICLR (2025-2026), ICML (2025-2026), ACML (2025)",
+    role: "Area chair",
+    details: "NeurIPS (2023-2027), ICLR (2025-2027), ICML (2025-2027), AISTATS (2027), ACML (2025)",
   },
   {
-    role: "Associate Editor",
-    details: "Bayesian Analysis (2025)",
+    role: "Associate editor",
+    details: "Bayesian Analysis (2025-2027)",
   },
   {
-    role: "Conference Reviewer",
+    role: "Conference reviewer",
     details: "NeurIPS, ICLR, ICML, AISTATS (since 2012), ECCV, CVPR, ICCV",
   },
   {
-    role: "Journal Reviewer",
+    role: "Journal reviewer",
     details: "Annals of Statistics (2025), JRSS-B (2024), Electronic Journal of Statistics (2021)",
   },
 ];

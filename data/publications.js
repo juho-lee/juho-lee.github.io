@@ -56,6 +56,126 @@ export const VENUE_ALIASES = {
 
 export const PUBLICATIONS = [
   {
+    title: "Variational Wrapper for Predictive Resampling",
+    titleSentenceCase: true,
+    category: "preprint",
+    authors: [
+      "Deukhwan Cho",
+      "Yejoon Yoon",
+      "Mohammad Emtiyaz Khan",
+      "Juho Lee",
+    ],
+    year: 2026,
+    venue: "arXiv",
+    links: [
+      { label: "Paper", url: "https://arxiv.org/abs/2612.26240" },
+    ],
+  },
+  {
+    title: "Functional Martingale Coherence and Amortized Uncertainty for Frozen Forecasters",
+    titleSentenceCase: true,
+    category: "preprint",
+    authors: [
+      "Deukhwan Cho",
+      "Juho Lee",
+    ],
+    year: 2026,
+    venue: "arXiv",
+    links: [
+      { label: "Paper", url: "https://arxiv.org/abs/2612.26212" },
+    ],
+  },
+  {
+    title: "{AlphaCast}: A Diffusion-Based Probabilistic Weather Forecasting System",
+    titleSentenceCase: true,
+    category: "preprint",
+    authors: [
+      "Gyeonghoon Ko",
+      "Yegon Kim",
+      "Jeongjun Lee",
+      "Giung Nam",
+      "Sunyoung Kim",
+      "Jeong Hoon Cho",
+      "Hyesook Lee",
+      "Juho Lee",
+    ],
+    year: 2026,
+    venue: "arXiv",
+    links: [
+      { label: "Paper", url: "https://arxiv.org/abs/2612.23267v1" },
+    ],
+  },
+  {
+    title: "Proper Scoring Rule-based Diffusion for Probabilistic Weather Forecasting",
+    titleSentenceCase: true,
+    category: "preprint",
+    authors: [
+      "Joonhyeong Park",
+      "Giung Nam",
+      "Hyungi Lee",
+      "Kyunghyun Cho",
+      "Byoungwoo Park",
+      "Juho Lee",
+    ],
+    year: 2026,
+    venue: "arXiv",
+    links: [
+      { label: "Paper", url: "https://arxiv.org/abs/2609.38632" },
+    ],
+  },
+  {
+    title: "{LongTake}: Learning to Sustain Dynamics in Long-Horizon Video Generation",
+    titleSentenceCase: true,
+    category: "preprint",
+    authors: [
+      "Byoungwoo Park",
+      "Jaemoo Choi",
+      "Juho Lee",
+      "Yongxin Chen",
+    ],
+    year: 2026,
+    venue: "arXiv",
+    links: [
+      { label: "Paper", url: "https://arxiv.org/abs/2609.38562" },
+      { label: "Page", url: "https://bw-park.github.io/LongTake/" },
+    ],
+  },
+  {
+    title: "Diffusion Policy Improvement with Proposal-Conditioned Refinement Flows",
+    titleSentenceCase: true,
+    category: "preprint",
+    authors: [
+      "Junhyun Ha",
+      "Juho Lee",
+      "Byoungwoo Park",
+    ],
+    year: 2026,
+    venue: "arXiv",
+    links: [
+      { label: "Paper", url: "https://arxiv.org/abs/2609.36812" },
+      { label: "Blog", url: "https://hajunhyun.github.io/blog/preflow/" },
+    ],
+  },
+  {
+    title: "No Pain, More Gain: Iterative Merging for Effective Multi-Teacher On-Policy Distillation",
+    titleSentenceCase: true,
+    category: "preprint",
+    authors: [
+      "Seonghyeon Kim",
+      "Chaeyun Jang",
+      "Noah Lee",
+      "Boseop Kim",
+      "Juho Lee",
+    ],
+    year: 2026,
+    venue: "arXiv",
+    links: [
+      { label: "Paper", url: "https://arxiv.org/abs/2609.34745" },
+      { label: "Page", url: "https://chaeyoon-jang.github.io/im-mopd/" },
+      { label: "Code", url: "https://github.com/shkim0824/immopd" },
+    ],
+  },
+  {
     title: "Competing Event Models: Next Event Prediction Under Interventions",
     titleSentenceCase: true,
     category: "conference",
@@ -68,8 +188,9 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "neurips",
-    status: "to_appear",
-    isNew: true,
+    links: [
+      { label: "Paper", url: "https://openreview.net/forum?id=ekD79mlpR7" },
+    ],
   },
   {
     title: "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
@@ -81,8 +202,9 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "neurips",
-    status: "to_appear",
-    isNew: true,
+    links: [
+      { label: "Paper", url: "https://openreview.net/forum?id=bk4w1XMdSu" },
+    ],
   },
   {
     title: "Coarse-to-Fine Compositional Diffusion for Long-Horizon Planning",
@@ -97,9 +219,8 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "neurips",
-    status: "to_appear",
-    isNew: true,
     links: [
+      { label: "Paper", url: "https://openreview.net/forum?id=xTMCXC32qJ" },
       { label: "Page", url: "https://cofi-diffusion.github.io/" },
       { label: "Code", url: "https://github.com/bw-park/CoFi" }
     ],
@@ -115,8 +236,9 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "neurips",
-    status: "to_appear",
-    isNew: true,
+    links: [
+      { label: "Paper", url: "https://openreview.net/forum?id=n94j33Dy4F" },
+    ],
   },
   {
     title: "Mixture-Trained Merging for Unified Multi-Objective Models",
@@ -133,8 +255,9 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "neurips",
-    status: "to_appear",
-    isNew: true,
+    links: [
+      { label: "Paper", url: "https://openreview.net/forum?id=8Ljh5OkXTi" },
+    ],
   },
   {
     title: "{SAVE}: Sparsity-Aware Influence Estimation for Vocabulary-Expanded {LLMs}",
@@ -149,8 +272,9 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "neurips",
-    status: "to_appear",
-    isNew: true,
+    links: [
+      { label: "Paper", url: "https://openreview.net/forum?id=TKPDoEpPd9" },
+    ],
   },
   {
     title: "{SKIM}: Pruning Large Language Model Agents via Selective Knowledge Informed Masking",
@@ -165,8 +289,9 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "neurips",
-    status: "to_appear",
-    isNew: true,
+    links: [
+      { label: "Paper", url: "https://openreview.net/forum?id=QLGlAPvyfZ" },
+    ],
   },
   {
     title: "Example-Based Spatial Guidance for Training-Free Concept Erasure in Diffusion Models",
@@ -181,8 +306,9 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "neurips",
-    status: "to_appear",
-    isNew: true,
+    links: [
+      { label: "Paper", url: "https://openreview.net/forum?id=kCWbL63oQy" },
+    ],
   },
   {
     title: "A Model-Free Universal {AI}",
@@ -1745,7 +1871,7 @@ export const PUBLICATIONS = [
   {
     title: "Hybrid generative-contrastive representation learning",
     titleSentenceCase: false,
-    category: "preprint",
+    category: "old_preprint",
     authors: [
       "Saehoon Kim",
       "Sungwoong Kim",
@@ -1760,7 +1886,7 @@ export const PUBLICATIONS = [
   {
     title: "Learning to pool in graph neural networks for extrapolation",
     titleSentenceCase: false,
-    category: "preprint",
+    category: "old_preprint",
     authors: [
       "Jihoon Ko",
       "Taehyung Kwon",
@@ -1776,7 +1902,7 @@ export const PUBLICATIONS = [
   {
     title: "Deep amortized clustering",
     titleSentenceCase: false,
-    category: "preprint",
+    category: "old_preprint",
     authors: [
       "Juho Lee",
       "Yoonho Lee",
@@ -1793,7 +1919,7 @@ export const PUBLICATIONS = [
   {
     title: "Adaptive network sparsification with dependent variational beta-Bernoulli dropout",
     titleSentenceCase: false,
-    category: "preprint",
+    category: "old_preprint",
     authors: [
       "Juho Lee",
       "Saehoon Kim",

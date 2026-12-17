@@ -3,10 +3,11 @@ import { ABOUT } from "./data/about.js";
 import { TALKS, TEACHING, SERVICE } from "./data/activities.js";
 
 const CATEGORY_ORDER = [
+  { key: "preprint", title: "Preprints" },
   { key: "conference", title: "Conference Proceedings" },
   { key: "journal", title: "Journals" },
   { key: "workshop", title: "Workshops" },
-  { key: "preprint", title: "Preprints" },
+  { key: "old_preprint", title: "Old Preprints" },
 ];
 
 const VALID_CATEGORIES = new Set(CATEGORY_ORDER.map((item) => item.key));
@@ -277,12 +278,14 @@ function renderActivities() {
 
   const talksHtml = [...TALKS]
     .sort((a, b) => Number(b.year) - Number(a.year))
-    .map(
-      (item) =>
-        `<li><strong>${escapeHtml(item.title)}</strong><br>${escapeHtml(item.event)}, ${escapeHtml(
-          item.location
-        )} (${escapeHtml(item.month || "")}${item.month ? " " : ""}${escapeHtml(item.year)})</li>`
-    )
+    .map((item) => {
+      const month = item.month ? `${item.month} ` : "";
+      const day = item.day ? `${item.day}, ` : "";
+      const date = `${month}${day}${item.year}`;
+      return `<li><strong>${escapeHtml(item.title)}</strong><br>${escapeHtml(item.event)}, ${escapeHtml(
+        item.location
+      )} (${escapeHtml(date)})</li>`;
+    })
     .join("");
 
   const teachingHtml = [...TEACHING]
@@ -358,7 +361,8 @@ function getBibKey(pub) {
 }
 
 function formatBibTeX(pub) {
-  const type = pub.category === "journal" ? "article" : pub.category === "preprint" ? "misc" : "inproceedings";
+  const isPreprint = pub.category === "preprint" || pub.category === "old_preprint";
+  const type = pub.category === "journal" ? "article" : isPreprint ? "misc" : "inproceedings";
   const key = getBibKey(pub);
   const lines = [`@${type}{${key},`];
 
@@ -537,25 +541,34 @@ function setupToTopButton() {
 
 function renderPublications() {
   const container = document.getElementById("publication-sections");
+  const navigation = document.getElementById("publication-nav");
   const legend = document.getElementById("author-legend");
   const counts = document.getElementById("publication-counts");
   if (!container) {
     return;
   }
 
+  const categoryCounts = Object.fromEntries(
+    CATEGORY_ORDER.map((category) => [
+      category.key,
+      PUBLICATIONS.filter((pub) => pub.category === category.key).length,
+    ])
+  );
+  const categories = CATEGORY_ORDER.filter(({ key }) => categoryCounts[key] > 0);
+
+  if (navigation) {
+    navigation.innerHTML = categories.map(({ key, title }) =>
+      `<a href="#publications-${key}">${escapeHtml(title)}</a>`
+    ).join("");
+  }
+
   if (counts) {
-    const categoryCounts = Object.fromEntries(
-      CATEGORY_ORDER.map((category) => [
-        category.key,
-        PUBLICATIONS.filter((pub) => pub.category === category.key).length,
-      ])
-    );
     counts.textContent = [
       `${PUBLICATIONS.length} publications`,
       `${categoryCounts.conference} conferences`,
       `${categoryCounts.journal} journals`,
       `${categoryCounts.workshop} workshops`,
-      `${categoryCounts.preprint} preprints`,
+      `${categoryCounts.preprint + categoryCounts.old_preprint} preprints`,
     ].join(" · ");
   }
 
@@ -563,12 +576,9 @@ function renderPublications() {
     legend.innerHTML = "Legend: <sup>*</sup> equal contribution, <sup>†</sup> co-corresponding authors";
   }
 
-  const sections = CATEGORY_ORDER.map((category) => {
+  const sections = categories.map((category) => {
     const grouped = PUBLICATIONS.filter((pub) => pub.category === category.key);
     const sorted = sortPublications(grouped);
-    if (sorted.length === 0) {
-      return "";
-    }
 
     const years = [...new Set(sorted.map((pub) => pub.year))];
     const yearGroups = years
@@ -578,6 +588,11 @@ function renderPublications() {
           .map((pub) => {
             const authors = formatAuthors(pub.authors);
             const links = formatLinks(pub.links);
+            const title = formatTitle(pub);
+            const titleUrl = pub.venue === "neurips" && pub.year === 2026 ? getPaperUrl(pub) : "";
+            const titleHtml = titleUrl
+              ? `<a href="${escapeHtml(titleUrl)}" target="_blank" rel="noreferrer">${title}</a>`
+              : title;
             const statusPrefix =
               pub.status === "to_appear" ? '<span class="pub-status">To appear in</span> ' : "";
             const pubId = getPublicationId(pub);
@@ -595,7 +610,7 @@ function renderPublications() {
 
             return `
               <li class="publication-item">
-                <div class="pub-title">${formatTitle(pub)}</div>
+                <div class="pub-title">${titleHtml}</div>
                 <div class="pub-authors">${authors}</div>
                 <div class="pub-meta">${metadata}</div>
                 <div class="bibtex-wrapper" data-bibtex-block="${escapeHtml(pubId)}" hidden>
@@ -619,7 +634,7 @@ function renderPublications() {
       .join("");
 
     return `
-      <section class="publication-group">
+      <section class="publication-group" id="publications-${category.key}">
         <h3>${escapeHtml(category.title)}</h3>
         <div class="publication-year-groups">${yearGroups}</div>
       </section>

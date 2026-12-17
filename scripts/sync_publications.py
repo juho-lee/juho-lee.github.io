@@ -16,6 +16,7 @@ from collections import Counter
 
 CATEGORY_MAP = {
     "Preprints": "preprint",
+    "Old Preprints": "old_preprint",
     "Journals": "journal",
     "Conferences": "conference",
     "Workshops": "workshop",
@@ -128,7 +129,7 @@ def parse_venue(line: str, category: str, paper_url: str):
     note = ""
 
     if not line:
-        if category == "preprint":
+        if category in ("preprint", "old_preprint"):
             m = re.search(r"/abs/(\d{2})(\d{2})\.", paper_url)
             if m:
                 yy = int(m.group(1))
@@ -169,7 +170,8 @@ def js_str(value: str) -> str:
 def emit_publication(pub: dict[str, object]) -> str:
     out = ["  {"]
     out.append(f"    title: {js_str(pub['title'])},")
-    out.append("    titleSentenceCase: false,")
+    title_sentence_case = "true" if pub["category"] == "preprint" else "false"
+    out.append(f"    titleSentenceCase: {title_sentence_case},")
     out.append(f"    category: {js_str(pub['category'])},")
     out.append("    authors: [")
     for author in pub["authors"]:
@@ -276,9 +278,9 @@ def main() -> None:
 
             for extra in logical[2:]:
                 value = clean(extra)
-                m_code = re.match(r"^\[Code\]\((.*?)\)", value)
-                if m_code:
-                    links.append({"label": "Code", "url": m_code.group(1).strip()})
+                m_link = re.match(r"^\[(Blog|Page|Code)\]\((.*?)\)", value)
+                if m_link:
+                    links.append({"label": m_link.group(1), "url": m_link.group(2).strip()})
                     continue
                 if not venue_line and (re.search(r"\d{4}", value) or value.startswith("To appear in")):
                     venue_line = value
@@ -302,7 +304,7 @@ def main() -> None:
 
     # Hand-tuned patch for preprint note line in source.
     for pub in publications:
-        if pub["title"] == "Deep amortized clustering" and pub["category"] == "preprint":
+        if pub["title"] == "Deep amortized clustering" and pub["category"] == "old_preprint":
             pub["venue"] = "arXiv"
             pub["note"] = "Preliminary version accepted at NeurIPS 2019 Sets & Partitions Workshop (oral)"
             pub["links"].append({"label": "Workshop", "url": "https://www.sets.parts"})
