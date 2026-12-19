@@ -12,13 +12,14 @@
       if (t) document.documentElement.setAttribute("data-theme", t);
     })();
   </script>
+  <script defer src="./components/research-interests/research-interests.js"></script>
 </head>
 
 <body>
   <header class="container site-header" id="top">
     <div class="header-main">
       <div>
-        <h1>Juho Lee</h1>
+        <h1><a class="home-link" href="index.html">Juho Lee</a></h1>
         <p class="subtitle">Associate Professor, Kim Jaechul Graduate School of AI, KAIST</p>
         <p class="header-links">
           <a href="https://scholar.google.com/citations?user=Py4URJUAAAAJ&hl=ko" target="_blank" rel="noreferrer">Google Scholar</a>
@@ -32,13 +33,12 @@
     </div>
   </header>
 
-  <nav class="site-nav" id="site-nav" aria-label="Sections">
+  <nav class="site-nav" id="site-nav" aria-label="Pages">
     <div class="container site-nav-inner">
       <a class="site-nav-name" href="#top" aria-hidden="true" tabindex="-1">Juho Lee</a>
-      <a href="#about">About</a>
-      <a href="#publications">Publications</a>
-      <a href="#activities">Activities</a>
-      <a href="#contact">Contact</a>
+      <a href="index.html" aria-current="page">About</a>
+      <a href="publications.html">Publications</a>
+      <a href="activities.html">Activities</a>
       <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode">☾</button>
     </div>
   </nav>
@@ -48,41 +48,15 @@
       <h2>About</h2>
       <div id="about-content"></div>
     </section>
-
-    <section id="publications" class="panel">
-      <div class="section-head">
-        <h2>Publications</h2>
-        <p class="section-note" id="publication-counts"></p>
-      </div>
-      <nav class="publication-nav" id="publication-nav" aria-label="Publication categories"></nav>
-      <div class="topic-filter" id="topic-filter" role="group" aria-label="Filter by topic"></div>
-      <p class="legend" id="author-legend"></p>
-      <div id="publication-sections" class="publication-sections"></div>
-    </section>
-
-    <section id="activities" class="panel">
-      <h2>Talks, Teaching, and Service</h2>
-      <div id="activities-content"></div>
-    </section>
-
-    <section id="contact" class="panel">
-      <h2>Contact</h2>
-      <p>
-        Email:
-        juholee [at] kaist [dot] ac [dot] kr
-      </p>
-      <p>
-        <a href="https://scholar.google.com/citations?user=Py4URJUAAAAJ&hl=ko" target="_blank" rel="noreferrer">Google Scholar</a>
-        <span class="dot">·</span>
-        <a href="https://github.com/juho-lee" target="_blank" rel="noreferrer">GitHub</a>
-        <span class="dot">·</span>
-        <a href="https://www.overleaf.com/read/mkfrcbwfcgmc#3d3dc6" target="_blank" rel="noreferrer">CV</a>
-      </p>
-    </section>
   </main>
 
-  <footer class="container site-footer">
-    <p>© Juho Lee</p>
+  <footer class="container site-footer" id="contact">
+    <p>
+      juholee [at] kaist [dot] ac [dot] kr
+      <span class="dot">·</span>
+      Kim Jaechul Graduate School of AI, KAIST
+    </p>
+    <p class="footer-copy">© Juho Lee</p>
   </footer>
 
   <button id="to-top-button" class="to-top-button" type="button" aria-label="Back to top">↑</button>

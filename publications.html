@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Publications — Juho Lee</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t) document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+
+<body>
+  <header class="container site-header" id="top">
+    <div class="header-main">
+      <div>
+        <h1><a class="home-link" href="index.html">Juho Lee</a></h1>
+        <p class="subtitle">Associate Professor, Kim Jaechul Graduate School of AI, KAIST</p>
+        <p class="header-links">
+          <a href="https://scholar.google.com/citations?user=Py4URJUAAAAJ&hl=ko" target="_blank" rel="noreferrer">Google Scholar</a>
+          <span class="dot">·</span>
+          <a href="https://github.com/juho-lee" target="_blank" rel="noreferrer">GitHub</a>
+          <span class="dot">·</span>
+          <a href="https://www.overleaf.com/read/mkfrcbwfcgmc#3d3dc6" target="_blank" rel="noreferrer">CV</a>
+        </p>
+      </div>
+      <img class="profile-photo" src="./assets/profile-cropped.png" alt="Portrait of Juho Lee" />
+    </div>
+  </header>
+
+  <nav class="site-nav" id="site-nav" aria-label="Pages">
+    <div class="container site-nav-inner">
+      <a class="site-nav-name" href="#top" aria-hidden="true" tabindex="-1">Juho Lee</a>
+      <a href="index.html">About</a>
+      <a href="publications.html" aria-current="page">Publications</a>
+      <a href="activities.html">Activities</a>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode">☾</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section id="publications" class="panel">
+      <div class="section-head">
+        <h2>Publications</h2>
+        <p class="section-note" id="publication-counts"></p>
+      </div>
+      <nav class="publication-nav" id="publication-nav" aria-label="Publication categories"></nav>
+      <div class="topic-filter" id="topic-filter" role="group" aria-label="Filter by topic"></div>
+      <p class="legend" id="author-legend"></p>
+      <div id="publication-sections" class="publication-sections"></div>
+    </section>
+  </main>
+
+  <footer class="container site-footer" id="contact">
+    <p>
+      juholee [at] kaist [dot] ac [dot] kr
+      <span class="dot">·</span>
+      Kim Jaechul Graduate School of AI, KAIST
+    </p>
+    <p class="footer-copy">© Juho Lee</p>
+  </footer>
+
+  <button id="to-top-button" class="to-top-button" type="button" aria-label="Back to top">↑</button>
+
+  <script type="module" src="app.js"></script>
+</body>
+
+</html>

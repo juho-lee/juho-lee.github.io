@@ -251,16 +251,6 @@ function renderAbout() {
     .map((paragraph) => `<p>${renderInlineMarkdown(paragraph)}</p>`)
     .join("");
 
-  const interestsHtml = (ABOUT.researchInterests || [])
-    .map((item) => {
-      const topic = TOPICS.find((t) => t.label.toLowerCase() === String(item).toLowerCase());
-      if (!topic) {
-        return `<li>${escapeHtml(item)}</li>`;
-      }
-      return `<li class="interest-item"><a href="#publications" data-topic="${escapeHtml(topic.key)}">${topicIcon(topic)}<span>${escapeHtml(item)}</span></a></li>`;
-    })
-    .join("");
-
   const studentsHtml = (ABOUT.prospectiveStudents || [])
     .map((paragraph) => `<p>${renderInlineMarkdown(paragraph)}</p>`)
     .join("");
@@ -271,14 +261,12 @@ function renderAbout() {
       ${bioHtml}
     </div>
     <div class="about-block">
-      <h3>Research Interests</h3>
-      <ul class="about-list interest-list">
-        ${interestsHtml}
-      </ul>
-    </div>
-    <div class="about-block">
       <h3>For Prospective Students</h3>
       ${studentsHtml}
+    </div>
+    <div class="about-block">
+      <h3>Research Interests</h3>
+      <research-interests></research-interests>
     </div>
   `;
 }
@@ -610,71 +598,31 @@ function setupTopicFilter() {
     }
     apply(active === chip.dataset.topic ? null : chip.dataset.topic);
   });
-
-  document.getElementById("about-content")?.addEventListener("click", (event) => {
-    const link = event.target.closest("a[data-topic]");
-    if (link) {
-      apply(link.dataset.topic);
-    }
-  });
 }
 
 function setupSiteNav() {
   const nav = document.getElementById("site-nav");
-  if (!nav) {
+  const header = document.querySelector(".site-header");
+  if (!nav || !header || !("IntersectionObserver" in window)) {
     return;
   }
 
-  const header = document.querySelector(".site-header");
-  if (header && "IntersectionObserver" in window) {
-    new IntersectionObserver(([entry]) => {
-      nav.classList.toggle("stuck", !entry.isIntersecting);
-    }).observe(header);
+  new IntersectionObserver(([entry]) => {
+    nav.classList.toggle("stuck", !entry.isIntersecting);
+  }).observe(header);
+}
+
+// Old single-page links such as /#publications now live on their own pages.
+function redirectLegacyAnchors() {
+  if (!document.getElementById("about-content")) {
+    return;
   }
-
-  const links = [...nav.querySelectorAll('a[href^="#"]:not(.site-nav-name)')];
-  const sections = links
-    .map((link) => document.getElementById(link.getAttribute("href").slice(1)))
-    .filter(Boolean);
-
-  const updateActive = () => {
-    const offset = nav.offsetHeight + 24;
-    let current = null;
-    for (const section of sections) {
-      if (section.getBoundingClientRect().top - offset <= 0) {
-        current = section;
-      }
-    }
-    const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
-    if (atBottom && sections.length) {
-      current = sections[sections.length - 1];
-    }
-    links.forEach((link) => {
-      const active = current && link.getAttribute("href") === `#${current.id}`;
-      if (active) {
-        link.setAttribute("aria-current", "true");
-      } else {
-        link.removeAttribute("aria-current");
-      }
-    });
-  };
-
-  let ticking = false;
-  window.addEventListener(
-    "scroll",
-    () => {
-      if (!ticking) {
-        ticking = true;
-        requestAnimationFrame(() => {
-          updateActive();
-          ticking = false;
-        });
-      }
-    },
-    { passive: true }
-  );
-  window.addEventListener("resize", updateActive);
-  updateActive();
+  const hash = location.hash;
+  if (hash.startsWith("#publications")) {
+    location.replace(`publications.html${hash === "#publications" ? "" : hash}`);
+  } else if (hash === "#activities") {
+    location.replace("activities.html");
+  }
 }
 
 function renderPublications() {
@@ -789,6 +737,7 @@ function renderPublications() {
   container.innerHTML = sections.join("");
 }
 
+redirectLegacyAnchors();
 renderAbout();
 renderPublications();
 renderActivities();

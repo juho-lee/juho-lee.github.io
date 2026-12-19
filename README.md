@@ -10,10 +10,13 @@ This is a from-scratch, beginner-friendly academic homepage prototype.
 
 ## Files
 
-- `index.html`: page structure.
+- `index.html`: home page (About, with the interactive Research Interests figures).
+- `publications.html`, `activities.html`: separate pages sharing the same header, nav and footer. Edit the header or nav in all three files.
 - `styles.css`: minimalist style (white background, black text, one link color).
-- `app.js`: renders about + publication entries from data.
-- `data/about.js`: your About content (bio/interests/prospective students).
+- `app.js`: renders whichever page's content is present from data.
+- `components/research-interests/`: the Research Interests web component (`research-interests.js`) and its standalone demos. Its text styles follow the site's CSS variables; edit topic titles and captions in the JS file.
+- `data/about.js`: your About content (bio/prospective students).
+- `data/topics.js`: publication topic tags and their icons. See `data/TAGGING_GUIDE.md`.
 - `data/publications.js`: generated publication data for the webpage.
 - `data/publications_source.md`: source markdown for publication sync.
 - `data/activities.js`: talks, teaching, and service content.
@@ -24,7 +27,6 @@ This is a from-scratch, beginner-friendly academic homepage prototype.
 1. Open `data/about.js`.
 2. Edit these arrays:
    - `bio` (paragraphs)
-   - `researchInterests` (bullet points)
    - `prospectiveStudents` (paragraphs)
 3. Save and refresh `http://localhost:8080`.
 

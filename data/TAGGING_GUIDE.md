@@ -33,12 +33,12 @@ Leave every other field and the file's formatting as they are. Change only the `
 
 - **BDL:** Bayesian neural networks, posterior sampling and SG-MCMC, ensembles seen as approximate Bayesian inference, Bayesian pseudo-coresets, Gaussian process views of neural networks, and uncertainty in deep networks.
 - **Bayesian nonparametrics are `etc`:** completely random measures, Pitman–Yor and Chinese restaurant processes, normalized random measures, power-law graph models, Lévy processes and Bayesian clustering models. These are older work and are tagged `etc` on purpose.
-- **Pred:** predictive views of Bayesian inference for large models: martingale posteriors, predictive resampling, coherence of predictive beliefs, and calibration and confidence of LLMs or large forecasters.
+- **Pred:** quantifying epistemic uncertainty from a model's predictions without a prior over its parameters: martingale posteriors, predictive resampling, coherence of predictive beliefs, and calibration and confidence of LLMs or large forecasters.
   - "Functional Martingale Coherence and Amortized Uncertainty for Frozen Forecasters" is Pred only. It is not a weather paper.
 - **FM:** neural processes, prior-fitted networks, amortized inference such as amortized clustering, and meta-learning or few-shot learning. Papers in the neural process or meta-learning line belong here almost always.
-- **SI:** agents and models that improve themselves: self-play, on-policy or multi-teacher distillation for agents, reward-guided self-refinement, pruning or compressing LLM agents, and synthetic data generation for improving models.
+- **SI:** agents and models that generate their own experience and learn from it: synthetic data, environment generation, self-play, agentic world models, on-policy or multi-teacher distillation for agents, reward-guided self-refinement, and pruning or compressing LLM agents.
   - "Generative Active Learning via Bayesian Acquisition …" is SI only, because it is about synthesizing data.
-- **Safety:** red-teaming, safety guard models, concept erasure and safeguards for generative models, adversarial attacks and defenses, and alignment to human preferences for safety.
+- **Safety:** keeping capable AI systems safe and aligned with human values: red-teaming, safety guard models, concept erasure and safeguards for generative models, adversarial attacks and defenses, and alignment to human preferences for safety.
 - **Generic post-training is `etc`:** post-training or model-merging techniques whose goal is not safety or alignment, such as "Mixture-Trained Merging for Unified Multi-Objective Models".
 - **Robustness is `etc`:** robust fine-tuning, out-of-distribution generalization (for example OOD QA) and spurious-correlation work.
 - **WX:** weather and climate forecasting models, including numerical weather prediction components. Other PDE or scientific ML work is `etc`.
