@@ -1,6 +1,13 @@
 import { PUBLICATIONS, VENUE_ALIASES } from "./data/publications.js";
 import { ABOUT } from "./data/about.js";
 import { TALKS, TEACHING, SERVICE } from "./data/activities.js";
+import { TOPICS } from "./data/topics.js";
+
+const TOPIC_MAP = new Map(TOPICS.map((topic) => [topic.key, topic]));
+
+function topicIcon(topic) {
+  return `<svg class="topic-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${topic.icon}</svg>`;
+}
 
 const CATEGORY_ORDER = [
   { key: "preprint", title: "Preprints" },
@@ -245,7 +252,13 @@ function renderAbout() {
     .join("");
 
   const interestsHtml = (ABOUT.researchInterests || [])
-    .map((item) => `<li>${escapeHtml(item)}</li>`)
+    .map((item) => {
+      const topic = TOPICS.find((t) => t.label.toLowerCase() === String(item).toLowerCase());
+      if (!topic) {
+        return `<li>${escapeHtml(item)}</li>`;
+      }
+      return `<li class="interest-item"><a href="#publications" data-topic="${escapeHtml(topic.key)}">${topicIcon(topic)}<span>${escapeHtml(item)}</span></a></li>`;
+    })
     .join("");
 
   const studentsHtml = (ABOUT.prospectiveStudents || [])
@@ -259,7 +272,7 @@ function renderAbout() {
     </div>
     <div class="about-block">
       <h3>Research Interests</h3>
-      <ul class="about-list">
+      <ul class="about-list interest-list">
         ${interestsHtml}
       </ul>
     </div>
@@ -475,6 +488,15 @@ function validatePublications() {
       }
     }
 
+    if (!Array.isArray(pub.tags) || pub.tags.length === 0) {
+      issues.push(`${id} -> missing tags (use "etc" if no topic fits)`);
+    }
+    for (const tag of pub.tags || []) {
+      if (!TOPIC_MAP.has(tag)) {
+        issues.push(`${id} -> unknown tag: ${tag}`);
+      }
+    }
+
     const key = `${pub.title}__${pub.year}`;
     if (seen.has(key)) {
       issues.push(`${id} -> duplicated title/year`);
@@ -539,6 +561,122 @@ function setupToTopButton() {
   updateVisibility();
 }
 
+function setupTopicFilter() {
+  const filter = document.getElementById("topic-filter");
+  const container = document.getElementById("publication-sections");
+  const navigation = document.getElementById("publication-nav");
+  if (!filter || !container) {
+    return;
+  }
+
+  const countFor = (key) => PUBLICATIONS.filter((pub) => (pub.tags || []).includes(key)).length;
+  filter.innerHTML = TOPICS.filter((topic) => countFor(topic.key) > 0)
+    .map(
+      (topic) =>
+        `<button class="topic-chip" type="button" data-topic="${escapeHtml(topic.key)}" aria-pressed="false" title="${escapeHtml(topic.label)}">${topicIcon(topic)}<span>${escapeHtml(topic.key === "etc" ? "etc" : topic.label)}</span><span class="topic-count">${countFor(topic.key)}</span></button>`
+    )
+    .join("");
+
+  let active = null;
+
+  const apply = (key) => {
+    active = key;
+    filter.querySelectorAll(".topic-chip").forEach((chip) => {
+      chip.setAttribute("aria-pressed", String(chip.dataset.topic === key));
+    });
+    filter.classList.toggle("has-active", Boolean(key));
+
+    container.querySelectorAll(".publication-item").forEach((item) => {
+      const tags = (item.dataset.tags || "").split(" ");
+      item.hidden = Boolean(key) && !tags.includes(key);
+    });
+    container.querySelectorAll(".publication-year-group").forEach((group) => {
+      group.hidden = !group.querySelector(".publication-item:not([hidden])");
+    });
+    container.querySelectorAll(".publication-group").forEach((group) => {
+      const empty = !group.querySelector(".publication-item:not([hidden])");
+      group.hidden = empty;
+      const navLink = navigation?.querySelector(`a[href="#${group.id}"]`);
+      if (navLink) {
+        navLink.hidden = empty;
+      }
+    });
+  };
+
+  filter.addEventListener("click", (event) => {
+    const chip = event.target.closest(".topic-chip");
+    if (!chip) {
+      return;
+    }
+    apply(active === chip.dataset.topic ? null : chip.dataset.topic);
+  });
+
+  document.getElementById("about-content")?.addEventListener("click", (event) => {
+    const link = event.target.closest("a[data-topic]");
+    if (link) {
+      apply(link.dataset.topic);
+    }
+  });
+}
+
+function setupSiteNav() {
+  const nav = document.getElementById("site-nav");
+  if (!nav) {
+    return;
+  }
+
+  const header = document.querySelector(".site-header");
+  if (header && "IntersectionObserver" in window) {
+    new IntersectionObserver(([entry]) => {
+      nav.classList.toggle("stuck", !entry.isIntersecting);
+    }).observe(header);
+  }
+
+  const links = [...nav.querySelectorAll('a[href^="#"]:not(.site-nav-name)')];
+  const sections = links
+    .map((link) => document.getElementById(link.getAttribute("href").slice(1)))
+    .filter(Boolean);
+
+  const updateActive = () => {
+    const offset = nav.offsetHeight + 24;
+    let current = null;
+    for (const section of sections) {
+      if (section.getBoundingClientRect().top - offset <= 0) {
+        current = section;
+      }
+    }
+    const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+    if (atBottom && sections.length) {
+      current = sections[sections.length - 1];
+    }
+    links.forEach((link) => {
+      const active = current && link.getAttribute("href") === `#${current.id}`;
+      if (active) {
+        link.setAttribute("aria-current", "true");
+      } else {
+        link.removeAttribute("aria-current");
+      }
+    });
+  };
+
+  let ticking = false;
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(() => {
+          updateActive();
+          ticking = false;
+        });
+      }
+    },
+    { passive: true }
+  );
+  window.addEventListener("resize", updateActive);
+  updateActive();
+}
+
 function renderPublications() {
   const container = document.getElementById("publication-sections");
   const navigation = document.getElementById("publication-nav");
@@ -589,19 +727,26 @@ function renderPublications() {
             const authors = formatAuthors(pub.authors);
             const links = formatLinks(pub.links);
             const title = formatTitle(pub);
-            const titleUrl = pub.venue === "neurips" && pub.year === 2026 ? getPaperUrl(pub) : "";
-            const titleHtml = titleUrl
-              ? `<a href="${escapeHtml(titleUrl)}" target="_blank" rel="noreferrer">${title}</a>`
-              : title;
+            const titleHtml = title;
             const statusPrefix =
               pub.status === "to_appear" ? '<span class="pub-status">To appear in</span> ' : "";
             const pubId = getPublicationId(pub);
             const bibtexBlock = escapeHtml(formatBibTeX(pub));
             const exportButtons = `<button class="action-link" type="button" data-action="toggle-bibtex" data-pub-id="${escapeHtml(pubId)}" aria-expanded="false">BibTeX</button>`;
+            const tags = (pub.tags || []).filter((key) => key !== "etc" && TOPIC_MAP.has(key));
+            const tagsHtml = tags.length
+              ? `<span class="pub-tags">${tags
+                  .map((key) => {
+                    const topic = TOPIC_MAP.get(key);
+                    return `<span class="pub-tag" title="${escapeHtml(topic.label)}">${topicIcon(topic)}${escapeHtml(topic.short)}</span>`;
+                  })
+                  .join("")}</span>`
+              : "";
             const metadata = [
               `<span class="pub-venue">${statusPrefix}${formatVenue(pub.venue, pub.year)}</span>`,
               pub.note ? `<span class="pub-label">${escapeHtml(pub.note)}</span>` : "",
               pub.isNew ? '<span class="pub-label pub-label-new">new</span>' : "",
+              tagsHtml,
               links,
               exportButtons,
             ]
@@ -609,7 +754,7 @@ function renderPublications() {
               .join(' <span class="dot">·</span> ');
 
             return `
-              <li class="publication-item">
+              <li class="publication-item" data-tags="${escapeHtml((pub.tags || []).join(" "))}">
                 <div class="pub-title">${titleHtml}</div>
                 <div class="pub-authors">${authors}</div>
                 <div class="pub-meta">${metadata}</div>
@@ -653,3 +798,5 @@ if (location.hostname === "localhost" || location.hostname === "127.0.0.1") {
 }
 setupThemeToggle();
 setupToTopButton();
+setupSiteNav();
+setupTopicFilter();

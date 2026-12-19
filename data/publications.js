@@ -67,6 +67,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "arXiv",
+    tags: ["predictive"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2612.26240" },
     ],
@@ -81,6 +82,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "arXiv",
+    tags: ["predictive"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2612.26212" },
     ],
@@ -101,43 +103,9 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "arXiv",
+    tags: ["weather"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2612.23267v1" },
-    ],
-  },
-  {
-    title: "Proper Scoring Rule-based Diffusion for Probabilistic Weather Forecasting",
-    titleSentenceCase: true,
-    category: "preprint",
-    authors: [
-      "Joonhyeong Park",
-      "Giung Nam",
-      "Hyungi Lee",
-      "Kyunghyun Cho",
-      "Byoungwoo Park",
-      "Juho Lee",
-    ],
-    year: 2026,
-    venue: "arXiv",
-    links: [
-      { label: "Paper", url: "https://arxiv.org/abs/2609.38632" },
-    ],
-  },
-  {
-    title: "{LongTake}: Learning to Sustain Dynamics in Long-Horizon Video Generation",
-    titleSentenceCase: true,
-    category: "preprint",
-    authors: [
-      "Byoungwoo Park",
-      "Jaemoo Choi",
-      "Juho Lee",
-      "Yongxin Chen",
-    ],
-    year: 2026,
-    venue: "arXiv",
-    links: [
-      { label: "Paper", url: "https://arxiv.org/abs/2609.38562" },
-      { label: "Page", url: "https://bw-park.github.io/LongTake/" },
     ],
   },
   {
@@ -151,15 +119,94 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "arXiv",
+    tags: ["agents"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2609.36812" },
       { label: "Blog", url: "https://hajunhyun.github.io/blog/preflow/" },
     ],
   },
   {
+    title: "{ChronoFlow}: Hierarchical Flow Matching for Irregular Time Series Generation",
+    titleSentenceCase: true,
+    category: "conference",
+    authors: [
+      "Changhun Kim",
+      "Sunguk Jang",
+      "Jeongjun Lee",
+      "Juhwan Choi",
+      "Sangchul Hahn",
+      "Grigorios Chrysos",
+      "Eunho Yang",
+      "Juho Lee",
+    ],
+    year: 2027,
+    venue: "iclr",
+    status: "to_appear",
+    tags: ["etc"],
+  },
+  {
+    title: "Personalized Query Enhancement via Reward-Guided Feedback Descent",
+    titleSentenceCase: true,
+    category: "conference",
+    authors: [
+      "Deukhwan Cho",
+      "Seungyoo Lee",
+      "Giung Nam",
+      "Hwang Woosung",
+      "Aelim Ahn",
+      "Wonjun Jang",
+      "Daeryong Kim",
+      "Min Seok Kim",
+      "Juho Lee",
+    ],
+    year: 2027,
+    venue: "iclr",
+    status: "to_appear",
+    tags: ["agents"],
+  },
+  {
+    title: "Proper Scoring Rule-based Diffusion for Probabilistic Weather Forecasting",
+    titleSentenceCase: true,
+    category: "conference",
+    authors: [
+      "Joonhyeong Park",
+      "Giung Nam",
+      "Hyungi Lee",
+      "Kyunghyun Cho",
+      "Byoungwoo Park",
+      "Juho Lee",
+    ],
+    year: 2027,
+    venue: "iclr",
+    status: "to_appear",
+    tags: ["weather"],
+    links: [
+      { label: "Paper", url: "https://arxiv.org/abs/2609.38632" },
+    ],
+  },
+  {
+    title: "{LongTake}: Learning to Sustain Dynamics in Long-Horizon Video Generation",
+    titleSentenceCase: true,
+    category: "conference",
+    authors: [
+      "Byoungwoo Park",
+      "Jaemoo Choi",
+      "Juho Lee",
+      "Yongxin Chen",
+    ],
+    year: 2027,
+    venue: "iclr",
+    status: "to_appear",
+    tags: ["etc"],
+    links: [
+      { label: "Paper", url: "https://arxiv.org/abs/2609.38562" },
+      { label: "Page", url: "https://bw-park.github.io/LongTake/" },
+    ],
+  },
+  {
     title: "No Pain, More Gain: Iterative Merging for Effective Multi-Teacher On-Policy Distillation",
     titleSentenceCase: true,
-    category: "preprint",
+    category: "conference",
     authors: [
       "Seonghyeon Kim",
       "Chaeyun Jang",
@@ -167,13 +214,30 @@ export const PUBLICATIONS = [
       "Boseop Kim",
       "Juho Lee",
     ],
-    year: 2026,
-    venue: "arXiv",
+    year: 2027,
+    venue: "iclr",
+    status: "to_appear",
+    tags: ["agents"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2609.34745" },
       { label: "Page", url: "https://chaeyoon-jang.github.io/im-mopd/" },
       { label: "Code", url: "https://github.com/shkim0824/immopd" },
     ],
+  },
+  {
+    title: "{DuplexKV}: Understanding and Learning {KV} Cache Eviction in Full-Duplex Speech Models",
+    titleSentenceCase: true,
+    category: "conference",
+    authors: [
+      "Jungwon Choi",
+      "Saehoon Kim",
+      "Byungseok Roh",
+      "Juho Lee",
+    ],
+    year: 2027,
+    venue: "iclr",
+    status: "to_appear",
+    tags: ["etc"],
   },
   {
     title: "Competing Event Models: Next Event Prediction Under Interventions",
@@ -188,6 +252,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "neurips",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=ekD79mlpR7" },
     ],
@@ -202,6 +267,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "neurips",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=bk4w1XMdSu" },
     ],
@@ -219,6 +285,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "neurips",
+    tags: ["agents"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=xTMCXC32qJ" },
       { label: "Page", url: "https://cofi-diffusion.github.io/" },
@@ -236,6 +303,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "neurips",
+    tags: ["agents"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=n94j33Dy4F" },
     ],
@@ -255,6 +323,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "neurips",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=8Ljh5OkXTi" },
     ],
@@ -272,6 +341,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "neurips",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=TKPDoEpPd9" },
     ],
@@ -289,6 +359,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "neurips",
+    tags: ["agents"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=QLGlAPvyfZ" },
     ],
@@ -306,6 +377,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "neurips",
+    tags: ["safety"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=kCWbL63oQy" },
     ],
@@ -320,6 +392,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "uai",
+    tags: ["agents"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2602.23242" },
     ],
@@ -338,6 +411,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "icml",
+    tags: ["predictive"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=1dvDUYc8nm" },
     ],
@@ -355,6 +429,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "icml",
+    tags: ["predictive"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=0zkIq9YKml" },
     ],
@@ -370,6 +445,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "icml",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=XcJk9un0Tb" },
     ],
@@ -384,6 +460,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "icml",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=qK2yxjJJCh" },
     ],
@@ -400,6 +477,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "icml",
+    tags: ["agents"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=70lhVsTZ62" },
     ],
@@ -421,6 +499,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "iclr",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=ZC2N9q8USm" },
     ],
@@ -438,6 +517,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "iclr",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=TuQW7VPfXF" },
     ],
@@ -457,6 +537,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "iclr",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=N51nP3TBwR" },
     ],
@@ -474,6 +555,7 @@ export const PUBLICATIONS = [
     ],
     year: 2025,
     venue: "neurips",
+    tags: ["fmsi"],
     note: "spotlight",
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=cLQlsOGqbM" },
@@ -494,6 +576,7 @@ export const PUBLICATIONS = [
     ],
     year: 2025,
     venue: "neurips",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=XLa5Puhqzg" },
     ],
@@ -514,6 +597,7 @@ export const PUBLICATIONS = [
     ],
     year: 2025,
     venue: "neurips",
+    tags: ["bdl"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=ZUb4JpNoJe" },
     ],
@@ -534,6 +618,7 @@ export const PUBLICATIONS = [
     ],
     year: 2025,
     venue: "neurips",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=Qq19n9LZ97" },
     ],
@@ -551,6 +636,7 @@ export const PUBLICATIONS = [
     ],
     year: 2025,
     venue: "neurips",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=7EjdHkOwc4" },
     ],
@@ -568,6 +654,7 @@ export const PUBLICATIONS = [
     ],
     year: 2025,
     venue: "neurips",
+    tags: ["predictive"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=Rgk129n73h" },
     ],
@@ -586,6 +673,7 @@ export const PUBLICATIONS = [
     ],
     year: 2025,
     venue: "neurips",
+    tags: ["fmsi"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=7cirmREfbc" },
     ],
@@ -602,6 +690,7 @@ export const PUBLICATIONS = [
     ],
     year: 2025,
     venue: "icml",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=ef1UHxznNy" },
     ],
@@ -622,6 +711,7 @@ export const PUBLICATIONS = [
     ],
     year: 2025,
     venue: "icml",
+    tags: ["fmsi"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2505.23032" },
     ],
@@ -639,6 +729,7 @@ export const PUBLICATIONS = [
     ],
     year: 2025,
     venue: "icml",
+    tags: ["bdl"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=waeJHU2oeI" },
     ],
@@ -654,6 +745,7 @@ export const PUBLICATIONS = [
     ],
     year: 2025,
     venue: "iclr",
+    tags: ["etc"],
     note: "oral presentation",
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=8zJRon6k5v" },
@@ -671,6 +763,7 @@ export const PUBLICATIONS = [
     ],
     year: 2025,
     venue: "iclr",
+    tags: ["fmsi"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=uGJxl2odR0" },
     ],
@@ -692,6 +785,7 @@ export const PUBLICATIONS = [
     ],
     year: 2025,
     venue: "iclr",
+    tags: ["safety"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=y3zswp3gek" },
     ],
@@ -715,6 +809,7 @@ export const PUBLICATIONS = [
     ],
     year: 2025,
     venue: "iclr",
+    tags: ["safety"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=1mXufFuv95" },
     ],
@@ -732,6 +827,7 @@ export const PUBLICATIONS = [
     ],
     year: 2025,
     venue: "iclr",
+    tags: ["bdl"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=exgLs4snap" },
     ],
@@ -747,6 +843,7 @@ export const PUBLICATIONS = [
     ],
     year: 2025,
     venue: "iclr",
+    tags: ["bdl"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=0NAVeUm7sk" },
     ],
@@ -765,6 +862,7 @@ export const PUBLICATIONS = [
     ],
     year: 2025,
     venue: "ijcai",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2505.13232" },
     ],
@@ -779,6 +877,7 @@ export const PUBLICATIONS = [
     ],
     year: 2024,
     venue: "neurips",
+    tags: ["bdl"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=CbtkDWZzDq" },
     ],
@@ -794,6 +893,7 @@ export const PUBLICATIONS = [
     ],
     year: 2024,
     venue: "neurips",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=wl44W8xpc7" },
     ],
@@ -810,6 +910,7 @@ export const PUBLICATIONS = [
     ],
     year: 2024,
     venue: "neurips",
+    tags: ["etc"],
     note: "spotlight",
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=lV4kTHTgpJ" },
@@ -827,6 +928,7 @@ export const PUBLICATIONS = [
     ],
     year: 2024,
     venue: "neurips",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=WyQW4G57Zd" },
     ],
@@ -846,6 +948,7 @@ export const PUBLICATIONS = [
     ],
     year: 2024,
     venue: "icml",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://proceedings.mlr.press/v235/moon24a.html" },
     ],
@@ -862,6 +965,7 @@ export const PUBLICATIONS = [
     ],
     year: 2024,
     venue: "icml",
+    tags: ["bdl"],
     links: [
       { label: "Paper", url: "https://proceedings.mlr.press/v235/kim24k.html" },
     ],
@@ -878,6 +982,7 @@ export const PUBLICATIONS = [
     ],
     year: 2024,
     venue: "icml",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://proceedings.mlr.press/v235/kim24q.html" },
     ],
@@ -894,6 +999,7 @@ export const PUBLICATIONS = [
     ],
     year: 2024,
     venue: "iclr",
+    tags: ["bdl"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=vSwu81S33z" },
     ],
@@ -909,6 +1015,7 @@ export const PUBLICATIONS = [
     ],
     year: 2024,
     venue: "iclr",
+    tags: ["bdl"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=Mgq6kxl115" },
     ],
@@ -924,6 +1031,7 @@ export const PUBLICATIONS = [
     ],
     year: 2024,
     venue: "iclr",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=2JF8mJRJ7M" },
     ],
@@ -942,6 +1050,7 @@ export const PUBLICATIONS = [
     ],
     year: 2024,
     venue: "iclr",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=h57gkDO2Yg" },
     ],
@@ -958,6 +1067,7 @@ export const PUBLICATIONS = [
     ],
     year: 2024,
     venue: "iclr",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=Y9t7MqZtCR" },
     ],
@@ -973,6 +1083,7 @@ export const PUBLICATIONS = [
     ],
     year: 2024,
     venue: "aaai",
+    tags: ["safety"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2308.10779" },
     ],
@@ -991,6 +1102,7 @@ export const PUBLICATIONS = [
     ],
     year: 2024,
     venue: "eccv",
+    tags: ["safety"],
     links: [
       { label: "Paper", url: "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/08393.pdf" },
     ],
@@ -1006,6 +1118,7 @@ export const PUBLICATIONS = [
     ],
     year: 2023,
     venue: "neurips",
+    tags: ["bdl"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2310.17852" },
     ],
@@ -1024,6 +1137,7 @@ export const PUBLICATIONS = [
     ],
     year: 2023,
     venue: "icml",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://proceedings.mlr.press/v202/kim23m.html" },
     ],
@@ -1040,6 +1154,7 @@ export const PUBLICATIONS = [
     ],
     year: 2023,
     venue: "icml",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://proceedings.mlr.press/v202/kim23p.html" },
     ],
@@ -1058,6 +1173,7 @@ export const PUBLICATIONS = [
     ],
     year: 2023,
     venue: "icml",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://proceedings.mlr.press/v202/willette23a.html" },
     ],
@@ -1074,6 +1190,7 @@ export const PUBLICATIONS = [
     ],
     year: 2023,
     venue: "icml",
+    tags: ["bdl"],
     links: [
       { label: "Paper", url: "https://proceedings.mlr.press/v202/yun23a.html" },
     ],
@@ -1089,6 +1206,7 @@ export const PUBLICATIONS = [
     ],
     year: 2023,
     venue: "iclr",
+    tags: ["bdl"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=IVESH65r0Ar" },
     ],
@@ -1104,6 +1222,7 @@ export const PUBLICATIONS = [
     ],
     year: 2023,
     venue: "iclr",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=bcYZwYo-0t" },
     ],
@@ -1121,6 +1240,7 @@ export const PUBLICATIONS = [
     ],
     year: 2023,
     venue: "iclr",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=7sn6Vxp92xV" },
     ],
@@ -1138,6 +1258,7 @@ export const PUBLICATIONS = [
     ],
     year: 2023,
     venue: "iclr",
+    tags: ["fmsi"],
     note: "Notable top 25%",
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=-9PVqZ-IR_" },
@@ -1156,6 +1277,7 @@ export const PUBLICATIONS = [
     ],
     year: 2023,
     venue: "iclr",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=kj6oK_Hj40" },
     ],
@@ -1174,6 +1296,7 @@ export const PUBLICATIONS = [
     ],
     year: 2022,
     venue: "neurips",
+    tags: ["bdl"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2210.06205" },
     ],
@@ -1191,6 +1314,7 @@ export const PUBLICATIONS = [
     ],
     year: 2022,
     venue: "neurips",
+    tags: ["fmsi"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2205.09990" },
     ],
@@ -1207,6 +1331,7 @@ export const PUBLICATIONS = [
     ],
     year: 2022,
     venue: "icml",
+    tags: ["bdl"],
     links: [
       { label: "Paper", url: "https://proceedings.mlr.press/v162/nam22a.html" },
       { label: "Code", url: "https://github.com/cs-giung/distill-latentbe" },
@@ -1226,6 +1351,7 @@ export const PUBLICATIONS = [
     ],
     year: 2022,
     venue: "icml",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://proceedings.mlr.press/v162/andreis22a.html" },
     ],
@@ -1242,6 +1368,7 @@ export const PUBLICATIONS = [
     ],
     year: 2022,
     venue: "iclr",
+    tags: ["fmsi"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2110.06381" },
     ],
@@ -1258,6 +1385,7 @@ export const PUBLICATIONS = [
     ],
     year: 2022,
     venue: "iclr",
+    tags: ["bdl"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2107.01408" },
     ],
@@ -1274,6 +1402,7 @@ export const PUBLICATIONS = [
     ],
     year: 2022,
     venue: "iclr",
+    tags: ["fmsi"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2110.02600" },
     ],
@@ -1290,6 +1419,7 @@ export const PUBLICATIONS = [
     ],
     year: 2021,
     venue: "neurips",
+    tags: ["bdl"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2110.14149" },
       { label: "Code", url: "https://github.com/cs-giung/giung2/tree/main/projects/Diversity-Matters" },
@@ -1307,6 +1437,7 @@ export const PUBLICATIONS = [
     ],
     year: 2021,
     venue: "neurips",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2103.01615" },
     ],
@@ -1322,6 +1453,7 @@ export const PUBLICATIONS = [
     ],
     year: 2021,
     venue: "icml",
+    tags: ["safety"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2106.06041" },
       { label: "Code", url: "https://github.com/jmyoon1/adp" },
@@ -1339,6 +1471,7 @@ export const PUBLICATIONS = [
     ],
     year: 2021,
     venue: "acl",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2105.02692" },
     ],
@@ -1355,6 +1488,7 @@ export const PUBLICATIONS = [
     ],
     year: 2021,
     venue: "cvpr",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2103.15619" },
       { label: "Code", url: "https://github.com/jw9730/setvae" },
@@ -1374,6 +1508,7 @@ export const PUBLICATIONS = [
     ],
     year: 2021,
     venue: "iccv",
+    tags: ["fmsi"],
     links: [
       { label: "Paper", url: "https://openaccess.thecvf.com/content/ICCV2021/html/Liu_A_Multi-Mode_Modulator_for_Multi-Domain_Few-Shot_Classification_ICCV_2021_paper.html" },
     ],
@@ -1392,6 +1527,7 @@ export const PUBLICATIONS = [
     ],
     year: 2020,
     venue: "neurips",
+    tags: ["fmsi"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2008.02956" },
       { label: "Code", url: "https://github.com/juho-lee/bnp" },
@@ -1410,6 +1546,7 @@ export const PUBLICATIONS = [
     ],
     year: 2020,
     venue: "neurips",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2008.02953" },
       { label: "Code", url: "https://github.com/yoonholee/neural-complexity" },
@@ -1430,6 +1567,7 @@ export const PUBLICATIONS = [
     ],
     year: 2020,
     venue: "icml",
+    tags: ["fmsi"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2006.05419" },
     ],
@@ -1447,6 +1585,7 @@ export const PUBLICATIONS = [
     ],
     year: 2020,
     venue: "aaai",
+    tags: ["bdl"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/1806.01551" },
     ],
@@ -1462,6 +1601,7 @@ export const PUBLICATIONS = [
     ],
     year: 2019,
     venue: "icml",
+    tags: ["etc"],
     note: "long oral presentation",
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/1902.04714" },
@@ -1481,6 +1621,7 @@ export const PUBLICATIONS = [
     ],
     year: 2019,
     venue: "icml",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/1810.00825v3" },
       { label: "Code", url: "https://github.com/juho-lee/set_transformer" },
@@ -1501,6 +1642,7 @@ export const PUBLICATIONS = [
     ],
     year: 2019,
     venue: "iclr",
+    tags: ["fmsi"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/1805.10002" },
     ],
@@ -1517,6 +1659,7 @@ export const PUBLICATIONS = [
     ],
     year: 2019,
     venue: "aistats",
+    tags: ["etc"],
     note: "oral presentation",
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/1810.01778" },
@@ -1536,6 +1679,7 @@ export const PUBLICATIONS = [
     ],
     year: 2018,
     venue: "neurips",
+    tags: ["bdl"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/1712.07834" },
       { label: "Code", url: "https://github.com/haebeom-lee/dropmax" },
@@ -1556,6 +1700,7 @@ export const PUBLICATIONS = [
     ],
     year: 2018,
     venue: "neurips",
+    tags: ["bdl"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/1805.09653" },
     ],
@@ -1573,6 +1718,7 @@ export const PUBLICATIONS = [
     ],
     year: 2017,
     venue: "icml",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "http://proceedings.mlr.press/v70/lee17a.html" },
       { label: "Code", url: "https://github.com/juho-lee/powerlawgraph" },
@@ -1589,6 +1735,7 @@ export const PUBLICATIONS = [
     ],
     year: 2016,
     venue: "neurips",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://papers.nips.cc/paper/6348-finite-dimensional-bfry-priors-and-variational-bayesian-inference-for-power-law-models" },
     ],
@@ -1603,6 +1750,7 @@ export const PUBLICATIONS = [
     ],
     year: 2015,
     venue: "neurips",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://papers.nips.cc/paper/5800-tree-guided-mcmc-inference-for-normalized-random-measure-mixture-models" },
       { label: "Code", url: "https://github.com/juho-lee/nrmm.cpp" },
@@ -1618,6 +1766,7 @@ export const PUBLICATIONS = [
     ],
     year: 2015,
     venue: "aistats",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "http://proceedings.mlr.press/v38/lee15c.html" },
     ],
@@ -1632,6 +1781,7 @@ export const PUBLICATIONS = [
     ],
     year: 2014,
     venue: "aistats",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "http://proceedings.mlr.press/v33/lee14.html" },
     ],
@@ -1648,6 +1798,7 @@ export const PUBLICATIONS = [
     ],
     year: 2012,
     venue: "eccv",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://link.springer.com/chapter/10.1007/978-3-642-33765-9_61" },
     ],
@@ -1666,6 +1817,7 @@ export const PUBLICATIONS = [
     ],
     year: 2025,
     venue: "tmlr",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2302.01002" },
     ],
@@ -1681,6 +1833,7 @@ export const PUBLICATIONS = [
     ],
     year: 2023,
     venue: "Bernoulli",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://projecteuclid.org/journals/bernoulli/volume-29/issue-3/A-unified-construction-for-series-representations-and-finite-approximations-of/10.3150/22-BEJ1536.short" },
     ],
@@ -1699,6 +1852,7 @@ export const PUBLICATIONS = [
     ],
     year: 2023,
     venue: "jmlr",
+    tags: ["bdl"],
     links: [
       { label: "Paper", url: "https://www.jmlr.org/papers/v24/22-0537.html" },
     ],
@@ -1714,6 +1868,7 @@ export const PUBLICATIONS = [
     ],
     year: 2022,
     venue: "Bayesian Analysis",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://projecteuclid.org/journals/bayesian-analysis/advance-publication/The-Normal-Generalised-Gamma-Pareto-Process--A-Novel-Pure/10.1214/22-BA1343.full" },
     ],
@@ -1733,6 +1888,7 @@ export const PUBLICATIONS = [
     ],
     year: 2022,
     venue: "Journal of Advances in Modeling Earth Systems",
+    tags: ["weather"],
     links: [
       { label: "Paper", url: "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021MS002921?af=R" },
     ],
@@ -1750,6 +1906,7 @@ export const PUBLICATIONS = [
     ],
     year: 2023,
     venue: "AAAI23 Bridge on Continual Casality",
+    tags: ["etc"],
     note: "oral presentation",
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=pKyB5wMnTiy" },
@@ -1769,6 +1926,7 @@ export const PUBLICATIONS = [
     ],
     year: 2023,
     venue: "ICML 2023 Workshop on Challenges in Deployable Generative AI",
+    tags: ["safety"],
     links: [
       { label: "Paper", url: "https://arxiv.org/pdf/2307.05977.pdf" },
     ],
@@ -1787,6 +1945,7 @@ export const PUBLICATIONS = [
     ],
     year: 2023,
     venue: "ICML 2023 workshop on Structured Probabilistic Inference & Generative Modeling",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=nhGdjo9Xed" },
     ],
@@ -1802,6 +1961,7 @@ export const PUBLICATIONS = [
     ],
     year: 2023,
     venue: "ICML 2023 workshop on Structured Probabilistic Inference & Generative Modeling",
+    tags: ["bdl"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=VTtUDU9YNE" },
     ],
@@ -1819,6 +1979,7 @@ export const PUBLICATIONS = [
     ],
     year: 2022,
     venue: "NeurIPS 2022 Workshop on Score-Based Methods",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=0J6afk9DqrR" },
     ],
@@ -1834,6 +1995,7 @@ export const PUBLICATIONS = [
     ],
     year: 2021,
     venue: "Third Symposium on Advances in Approximate Bayesian Inference",
+    tags: ["bdl"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=fuHh4CC3-5Z" },
     ],
@@ -1848,6 +2010,7 @@ export const PUBLICATIONS = [
     ],
     year: 2019,
     venue: "NeurIPS 2019 Graph Representation Learning workshop",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://grlearning.github.io/papers/19.pdf" },
     ],
@@ -1863,6 +2026,7 @@ export const PUBLICATIONS = [
     ],
     year: 2019,
     venue: "NeurIPS 2019 Sets & Partitions workshop",
+    tags: ["fmsi"],
     note: "contributed talk",
     links: [
       { label: "Paper", url: "https://slideslive.com/38923511/contributed-talk-towards-deep-amortized-clustering" },
@@ -1879,6 +2043,7 @@ export const PUBLICATIONS = [
     ],
     year: 2021,
     venue: "arXiv",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2106.06162" },
     ],
@@ -1895,6 +2060,7 @@ export const PUBLICATIONS = [
     ],
     year: 2021,
     venue: "arXiv",
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2106.06210" },
     ],
@@ -1910,6 +2076,7 @@ export const PUBLICATIONS = [
     ],
     year: 2019,
     venue: "arXiv",
+    tags: ["fmsi"],
     note: "Preliminary version accepted at NeurIPS 2019 Sets & Partitions Workshop (oral)",
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/1909.13433" },
@@ -1930,6 +2097,7 @@ export const PUBLICATIONS = [
     ],
     year: 2018,
     venue: "arXiv",
+    tags: ["bdl"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/1805.10896v3" },
     ],

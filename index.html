@@ -15,7 +15,7 @@
 </head>
 
 <body>
-  <header class="container site-header">
+  <header class="container site-header" id="top">
     <div class="header-main">
       <div>
         <h1>Juho Lee</h1>
@@ -30,14 +30,18 @@
       </div>
       <img class="profile-photo" src="./assets/profile-cropped.png" alt="Portrait of Juho Lee" />
     </div>
-    <nav>
+  </header>
+
+  <nav class="site-nav" id="site-nav" aria-label="Sections">
+    <div class="container site-nav-inner">
+      <a class="site-nav-name" href="#top" aria-hidden="true" tabindex="-1">Juho Lee</a>
       <a href="#about">About</a>
       <a href="#publications">Publications</a>
       <a href="#activities">Activities</a>
       <a href="#contact">Contact</a>
       <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode">☾</button>
-    </nav>
-  </header>
+    </div>
+  </nav>
 
   <main class="container">
     <section id="about" class="panel">
@@ -51,6 +55,7 @@
         <p class="section-note" id="publication-counts"></p>
       </div>
       <nav class="publication-nav" id="publication-nav" aria-label="Publication categories"></nav>
+      <div class="topic-filter" id="topic-filter" role="group" aria-label="Filter by topic"></div>
       <p class="legend" id="author-legend"></p>
       <div id="publication-sections" class="publication-sections"></div>
     </section>

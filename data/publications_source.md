@@ -21,21 +21,9 @@ Deukhwan Cho, **Juho Lee**
 - [{AlphaCast}: A Diffusion-Based Probabilistic Weather Forecasting System](https://arxiv.org/abs/2612.23267v1)\\
 Gyeonghoon Ko, Yegon Kim, Jeongjun Lee, Giung Nam, Sunyoung Kim, Jeong Hoon Cho, Hyesook Lee, **Juho Lee**
 
-- [Proper Scoring Rule-based Diffusion for Probabilistic Weather Forecasting](https://arxiv.org/abs/2609.38632)\\
-Joonhyeong Park, Giung Nam, Hyungi Lee, Kyunghyun Cho, Byoungwoo Park, **Juho Lee**
-
-- [{LongTake}: Learning to Sustain Dynamics in Long-Horizon Video Generation](https://arxiv.org/abs/2609.38562)\\
-Byoungwoo Park, Jaemoo Choi, **Juho Lee**, Yongxin Chen\\
-[Page](https://bw-park.github.io/LongTake/)
-
 - [Diffusion Policy Improvement with Proposal-Conditioned Refinement Flows](https://arxiv.org/abs/2609.36812)\\
 Junhyun Ha, **Juho Lee**, Byoungwoo Park\\
 [Blog](https://hajunhyun.github.io/blog/preflow/)
-
-- [No Pain, More Gain: Iterative Merging for Effective Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2609.34745)\\
-Seonghyeon Kim, Chaeyun Jang, Noah Lee, Boseop Kim, **Juho Lee**\\
-[Page](https://chaeyoon-jang.github.io/im-mopd/)
-[Code](https://github.com/shkim0824/immopd)
 
 ## Journals
 - [Over-parameterised shallow neural networks with asymmetrical node scaling: global convergence guarantees and feature learning](https://arxiv.org/abs/2302.01002)\\
@@ -61,6 +49,33 @@ Journal of Advances in Modeling Earth Systems, October 2022
 
 
 ## Conferences
+
+- ChronoFlow: Hierarchical Flow Matching for Irregular Time Series Generation \\
+Changhun Kim, Sunguk Jang, Jeongjun Lee, Juhwan Choi, Sangchul Hahn, Grigorios Chrysos, Eunho Yang, **Juho Lee**\\
+To appear in ICLR 2027
+
+- Personalized Query Enhancement via Reward-Guided Feedback Descent \\
+Deukhwan Cho, Seungyoo Lee, Giung Nam, Hwang Woosung, Aelim Ahn, Wonjun Jang, Daeryong Kim, Min Seok Kim, **Juho Lee**\\
+To appear in ICLR 2027
+
+- [Proper Scoring Rule-based Diffusion for Probabilistic Weather Forecasting](https://arxiv.org/abs/2609.38632)\\
+Joonhyeong Park, Giung Nam, Hyungi Lee, Kyunghyun Cho, Byoungwoo Park, **Juho Lee**\\
+To appear in ICLR 2027
+
+- [{LongTake}: Learning to Sustain Dynamics in Long-Horizon Video Generation](https://arxiv.org/abs/2609.38562)\\
+Byoungwoo Park, Jaemoo Choi, **Juho Lee**, Yongxin Chen\\
+To appear in ICLR 2027
+[Page](https://bw-park.github.io/LongTake/)
+
+- [No Pain, More Gain: Iterative Merging for Effective Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2609.34745)\\
+Seonghyeon Kim, Chaeyun Jang, Noah Lee, Boseop Kim, **Juho Lee**\\
+To appear in ICLR 2027
+[Page](https://chaeyoon-jang.github.io/im-mopd/)
+[Code](https://github.com/shkim0824/immopd)
+
+- DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models \\
+Jungwon Choi, Saehoon Kim, Byungseok Roh, **Juho Lee**\\
+To appear in ICLR 2027
 
 - [Competing Event Models: Next Event Prediction Under Interventions](https://openreview.net/forum?id=ekD79mlpR7)\\
 Yoav Wald, Xiang Gao, Sumit Chopra, **Juho Lee**, Rajesh Ranganath\\
