@@ -119,7 +119,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "arXiv",
-    tags: ["agents"],
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2609.36812" },
       { label: "Blog", url: "https://hajunhyun.github.io/blog/preflow/" },
@@ -162,7 +162,7 @@ export const PUBLICATIONS = [
     year: 2027,
     venue: "iclr",
     status: "to_appear",
-    tags: ["agents"],
+    tags: ["etc"],
   },
   {
     title: "Proper Scoring Rule-based Diffusion for Probabilistic Weather Forecasting",
@@ -217,7 +217,7 @@ export const PUBLICATIONS = [
     year: 2027,
     venue: "iclr",
     status: "to_appear",
-    tags: ["agents"],
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2609.34745" },
       { label: "Page", url: "https://chaeyoon-jang.github.io/im-mopd/" },
@@ -285,7 +285,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "neurips",
-    tags: ["agents"],
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=xTMCXC32qJ" },
       { label: "Page", url: "https://cofi-diffusion.github.io/" },
@@ -392,7 +392,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "uai",
-    tags: ["agents"],
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2602.23242" },
     ],
@@ -411,7 +411,7 @@ export const PUBLICATIONS = [
     ],
     year: 2026,
     venue: "icml",
-    tags: ["predictive"],
+    tags: ["safety"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=1dvDUYc8nm" },
     ],
@@ -555,7 +555,7 @@ export const PUBLICATIONS = [
     ],
     year: 2025,
     venue: "neurips",
-    tags: ["fmsi"],
+    tags: ["etc"],
     note: "spotlight",
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=cLQlsOGqbM" },
@@ -597,7 +597,7 @@ export const PUBLICATIONS = [
     ],
     year: 2025,
     venue: "neurips",
-    tags: ["bdl"],
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=ZUb4JpNoJe" },
     ],
@@ -636,7 +636,7 @@ export const PUBLICATIONS = [
     ],
     year: 2025,
     venue: "neurips",
-    tags: ["etc"],
+    tags: ["agents"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=7EjdHkOwc4" },
     ],
@@ -654,7 +654,7 @@ export const PUBLICATIONS = [
     ],
     year: 2025,
     venue: "neurips",
-    tags: ["predictive"],
+    tags: ["safety"],
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=Rgk129n73h" },
     ],
@@ -1258,7 +1258,7 @@ export const PUBLICATIONS = [
     ],
     year: 2023,
     venue: "iclr",
-    tags: ["fmsi"],
+    tags: ["fmsi", "predictive"],
     note: "Notable top 25%",
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=-9PVqZ-IR_" },
@@ -1314,7 +1314,7 @@ export const PUBLICATIONS = [
     ],
     year: 2022,
     venue: "neurips",
-    tags: ["fmsi"],
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2205.09990" },
     ],
@@ -1368,7 +1368,7 @@ export const PUBLICATIONS = [
     ],
     year: 2022,
     venue: "iclr",
-    tags: ["fmsi"],
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2110.06381" },
     ],
@@ -1402,7 +1402,7 @@ export const PUBLICATIONS = [
     ],
     year: 2022,
     venue: "iclr",
-    tags: ["fmsi"],
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2110.02600" },
     ],
@@ -1508,7 +1508,7 @@ export const PUBLICATIONS = [
     ],
     year: 2021,
     venue: "iccv",
-    tags: ["fmsi"],
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://openaccess.thecvf.com/content/ICCV2021/html/Liu_A_Multi-Mode_Modulator_for_Multi-Domain_Few-Shot_Classification_ICCV_2021_paper.html" },
     ],
@@ -1642,7 +1642,7 @@ export const PUBLICATIONS = [
     ],
     year: 2019,
     venue: "iclr",
-    tags: ["fmsi"],
+    tags: ["etc"],
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/1805.10002" },
     ],
